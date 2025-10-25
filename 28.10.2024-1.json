@@ -1,0 +1,25 @@
+{
+    "name": "Paul Nguyen",
+    "age": 33,
+    "address": {
+        "street": "Robert Haven",
+        "city": "Olsonfurt",
+        "state": "Virginia",
+        "zip": "35312"
+    },
+    "contact": {
+        "phone": "856.205.3580",
+        "servicePhone": "800833732"
+    },
+    "birthday": "1992-10-10",
+    "ip": "101.207.98.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature account military body share here. Near north product conference light. Color expert great something speech hospital can.\nChair group each once.",
+        "bio": "Site identify like fast trouble. Church scientist appear item take.\nRule pretty happen remain director head child. Sort address affect Mrs politics."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
