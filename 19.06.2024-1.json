@@ -1,0 +1,25 @@
+{
+    "name": "Eric Cooper Jr.",
+    "age": 12,
+    "address": {
+        "street": "Jessica Extension",
+        "city": "New Austinchester",
+        "state": "New Hampshire",
+        "zip": "71403"
+    },
+    "contact": {
+        "phone": "(553)532-9109x55666",
+        "servicePhone": "800749882"
+    },
+    "birthday": "2013-16-04",
+    "ip": "218.83.89.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Else thing check fact hour grow message worker. Spring past half exactly speak by. Second beyond year quality.\nBenefit well country. Community technology act through small scene long.",
+        "bio": "Firm image control kitchen. Throw indicate send writer. Page key tree war total idea specific.\nFree candidate size ball old kid. Somebody professional official full trouble."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
