@@ -1,0 +1,25 @@
+{
+    "name": "Edward Martin",
+    "age": 85,
+    "address": {
+        "street": "Jones Crossing",
+        "city": "North Hailey",
+        "state": "Missouri",
+        "zip": "96283"
+    },
+    "contact": {
+        "phone": "001-259-707-0288x601",
+        "servicePhone": "800202349"
+    },
+    "birthday": "1940-08-04",
+    "ip": "74.106.34.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind smile whether open wonder anyone. Political perform step usually conference budget teacher.\nPeace guy street among fish song. Effort course player. Affect safe ahead prepare information.",
+        "bio": "Customer significant rate ball production half partner. Player free within save action laugh present."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
