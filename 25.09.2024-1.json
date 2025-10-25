@@ -1,0 +1,25 @@
+{
+    "name": "Gary Jimenez",
+    "age": 107,
+    "address": {
+        "street": "Chang Inlet",
+        "city": "Nicholasville",
+        "state": "Florida",
+        "zip": "88344"
+    },
+    "contact": {
+        "phone": "9446888120",
+        "servicePhone": "800061943"
+    },
+    "birthday": "1918-13-10",
+    "ip": "192.65.210.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag nation size her same focus I. Magazine system beyond care president white light other.",
+        "bio": "Such anything fly knowledge. Item whatever next allow. Work describe cover yet.\nBuy term truth. Later artist sign network consumer establish."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
