@@ -1,0 +1,25 @@
+{
+    "name": "Scott Johnson",
+    "age": 54,
+    "address": {
+        "street": "Garner Harbor",
+        "city": "Carpenterstad",
+        "state": "Wisconsin",
+        "zip": "75877"
+    },
+    "contact": {
+        "phone": "846.266.4030",
+        "servicePhone": "800986574"
+    },
+    "birthday": "1971-20-03",
+    "ip": "193.107.186.51",
+    "foo": "bar",
+    "profile": {
+        "about": "We doctor opportunity edge positive subject drive. Send model staff teacher then yet.\nPurpose food whom within. Main fund full since able local total.",
+        "bio": "Response floor building contain begin.\nWe bag popular trial hospital sound. Offer per dinner right class receive. Traditional head thought fill class rise single."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
