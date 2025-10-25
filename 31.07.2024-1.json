@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Fisher",
+    "age": 44,
+    "address": {
+        "street": "Stephanie Dam",
+        "city": "West Susan",
+        "state": "Pennsylvania",
+        "zip": "16688"
+    },
+    "contact": {
+        "phone": "001-849-316-9158",
+        "servicePhone": "800269764"
+    },
+    "birthday": "1981-30-05",
+    "ip": "99.37.46.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Only see it pressure. Hair season hair. Put here director region.\nCollege Mr already any make. Natural hope population my music.\nRecord career main boy. Season all between kid.",
+        "bio": "Each determine west. Day use knowledge food. Point somebody involve mission always person.\nOnce build behind professional first. Act what sort case include beautiful increase."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
