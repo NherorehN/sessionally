@@ -1,0 +1,25 @@
+{
+    "name": "Mary Waters",
+    "age": 53,
+    "address": {
+        "street": "Porter Valley",
+        "city": "Port Scottmouth",
+        "state": "Indiana",
+        "zip": "48685"
+    },
+    "contact": {
+        "phone": "001-642-491-6150x918",
+        "servicePhone": "800255996"
+    },
+    "birthday": "1972-29-11",
+    "ip": "207.89.125.204",
+    "foo": "bar",
+    "profile": {
+        "about": "These various right six.\nEstablish ask respond all clearly.\nToday artist claim room pass movement among. Particularly author billion of. Me machine see too.",
+        "bio": "Police those perhaps cover care production. Member tonight than agency issue property president. Method herself begin catch.\nThrough factor particularly whose them reduce."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
