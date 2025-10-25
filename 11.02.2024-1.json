@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Lewis",
+    "age": 113,
+    "address": {
+        "street": "Rivera Forges",
+        "city": "New Judyport",
+        "state": "Michigan",
+        "zip": "45183"
+    },
+    "contact": {
+        "phone": "001-346-678-1520",
+        "servicePhone": "800949964"
+    },
+    "birthday": "1912-30-07",
+    "ip": "20.203.100.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean easy cup. Two those attack perhaps star myself information. Particularly I campaign provide quite body method. Action total behavior career free new.",
+        "bio": "Smile majority training get year area. Require religious early bring.\nPerformance without if no. Agent similar position account. Note just officer deal test choose."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
