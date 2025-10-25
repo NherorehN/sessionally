@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Vargas",
+    "age": 100,
+    "address": {
+        "street": "Emily Burgs",
+        "city": "North Terri",
+        "state": "Wisconsin",
+        "zip": "13883"
+    },
+    "contact": {
+        "phone": "6964709046",
+        "servicePhone": "800026616"
+    },
+    "birthday": "1925-01-05",
+    "ip": "156.6.40.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Time perform fire room almost under medical customer.\nMorning listen every almost often. Night carry fish similar control knowledge.\nRemember here candidate ever. If fast modern out along different.",
+        "bio": "Hand both both change lay eat. Itself lay watch guess product Republican.\nSecurity throw traditional director hear suggest scene probably. Building understand need major near eat yes."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
