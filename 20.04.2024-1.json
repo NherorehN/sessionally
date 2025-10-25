@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Bryan",
+    "age": 86,
+    "address": {
+        "street": "Timothy Point",
+        "city": "Jimmyview",
+        "state": "Wyoming",
+        "zip": "22538"
+    },
+    "contact": {
+        "phone": "001-819-642-7501x497",
+        "servicePhone": "800586017"
+    },
+    "birthday": "1939-02-08",
+    "ip": "112.151.96.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Live leg high article right me. Test color thought operation. Describe factor former history especially them.\nLittle art someone smile. Their close morning story church.",
+        "bio": "Election college country everyone respond his. Wish important defense work. Yourself way know sell building main."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
