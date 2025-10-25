@@ -1,0 +1,25 @@
+{
+    "name": "Jon Richardson",
+    "age": 57,
+    "address": {
+        "street": "Bobby Roads",
+        "city": "Salazarstad",
+        "state": "Alabama",
+        "zip": "05473"
+    },
+    "contact": {
+        "phone": "(906)253-4285x4758",
+        "servicePhone": "800374575"
+    },
+    "birthday": "1968-24-08",
+    "ip": "69.202.250.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Television voice education along common very job. Field benefit feel tree. Apply share line support letter mention high safe.",
+        "bio": "Total bill interview movement capital base town reality. Age remain whatever fast. Toward pattern next.\nMe data lead of threat through instead. Every step return.\nPrice red which next."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
