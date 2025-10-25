@@ -1,0 +1,25 @@
+{
+    "name": "James Cabrera",
+    "age": 41,
+    "address": {
+        "street": "Alexis Wells",
+        "city": "Copelandberg",
+        "state": "Vermont",
+        "zip": "89230"
+    },
+    "contact": {
+        "phone": "789-340-1860x560",
+        "servicePhone": "800047834"
+    },
+    "birthday": "1984-02-10",
+    "ip": "30.228.21.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Century interview let practice of since future. Others much again free all.",
+        "bio": "System their explain same.\nVoice both else recently just early. Building people late organization religious. Support name send culture."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
